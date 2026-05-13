@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About Me - Ginces</title>
+
+	<link rel="stylesheet" href="css/bootstrap-grid.css">
+
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+	<style>
+
+		*{
+			margin:0;
+			padding:0;
+			box-sizing:border-box;
+		}
+
+		body{
+			background:#111;
+			font-family:'Poppins', sans-serif;
+			color:#f5f5f5;
+		}
+
+		/* NAVBAR */
+
+		nav{
+			padding:25px 60px;
+			background:#000;
+			position:sticky;
+			top:0;
+			z-index:1000;
+			border-bottom:1px solid #333;
+		}
+
+		nav ul{
+			list-style:none;
+			display:flex;
+			justify-content:center;
+			gap:45px;
+		}
+
+		nav a{
+			text-decoration:none;
+			color:#f5f5f5;
+			font-size:14px;
+			letter-spacing:2px;
+			transition:0.3s;
+		}
+
+		nav a:hover{
+			color:#999;
+		}
+
+		/* CONTAINER */
+
+		.container-detail{
+			max-width:1150px;
+			margin:60px auto;
+			background:#1b1b1b;
+			border-radius:35px;
+			padding:70px;
+			box-shadow:0 10px 40px rgba(0,0,0,0.4);
+		}
+
+		/* IMAGE */
+
+		.image{
+			text-align:center;
+		}
+
+		.image img{
+			width:100%;
+			max-width:500px;
+			border-radius:30px;
+			box-shadow:0 10px 30px rgba(0,0,0,0.5);
+			transition:0.5s;
+		}
+
+		.image img:hover{
+			transform:scale(1.02);
+		}
+
+		/* TEXT */
+
+		.text-content{
+			margin-top:50px;
+		}
+
+		h1{
+			font-family:'Inknut Antiqua', serif;
+			font-size:55px;
+			line-height:1.3;
+			text-align:center;
+			color:white;
+			margin-bottom:35px;
+		}
+
+		h2{
+			font-family:'Inknut Antiqua', serif;
+			font-size:32px;
+			margin-top:55px;
+			margin-bottom:20px;
+			color:#d9d9d9;
+		}
+
+		p{
+			font-size:17px;
+			line-height:2;
+			margin-bottom:20px;
+			color:#cccccc;
+		}
+
+		/* LIST */
+
+		.memory-box{
+			background:#2a2a2a;
+			padding:35px;
+			border-radius:25px;
+			margin-top:25px;
+		}
+
+		ul{
+			padding-left:20px;
+		}
+
+		ul li{
+			font-size:17px;
+			line-height:2;
+			margin-bottom:10px;
+			color:#dddddd;
+		}
+
+		/* BUTTON */
+
+		.button{
+			display:inline-block;
+			margin-top:40px;
+			padding:15px 38px;
+			border-radius:50px;
+			background:white;
+			color:black;
+			text-decoration:none;
+			font-size:15px;
+			letter-spacing:1px;
+			transition:0.4s;
+		}
+
+		.button:hover{
+			background:#555;
+			color:white;
+			transform:translateY(-3px);
+		}
+
+		.button-box{
+			text-align:center;
+		}
+
+		/* FOOTER */
+
+		footer{
+			text-align:center;
+			padding:45px;
+			margin-top:40px;
+			background:#000;
+			font-size:15px;
+			color:#aaa;
+		}
+
+		footer p{
+			margin:0;
+		}
+
+		/* RESPONSIVE */
+
+		@media(max-width:768px){
+
+			.container-detail{
+				padding:35px;
+				margin:20px;
+			}
+
+			h1{
+				font-size:35px;
+			}
+
+			h2{
+				font-size:24px;
+			}
+
+			p,
+			ul li{
+				font-size:15px;
+			}
+
+			nav ul{
+				flex-wrap:wrap;
+				gap:20px;
+			}
+
+		}
+
+	</style>
+</head>
+
+<body>
+
+	<nav>
+		<ul>
+			<li><a href="#contact">CONTACT</a></li>
+			<li><a href="#">WORKS</a></li>
+			<li><a href="#">EXPERIENCE</a></li>
+			<li><a href="index.html">HOME</a></li>
+			<li><a href="profil.html">PROFILE</a></li>
+			<li><a href="https://www.instagram.com/" target="_blank">INSTAGRAM</a></li>
+			<li><a href="#">LINKEDIN</a></li>
+		</ul>
+	</nav>
+
+	<div class="container-detail">
+
+		<div class="image">
+			<img src="img/techstart.jpeg" alt="Ginces">
+		</div>
+
+		<div class="text-content">
+
+			<h1>
+				regu anggrek story <br>
+			</h1>
+
+			<p>
+				suatu kebanggan bagi gue atas posisi ini, yang dimana
+				ini adalah posisi yang menonjol kalo kata orang haha
+				ya jelas lah kapan lagi di pimpin sama korlap gemoi dan cantik ini
+			</p>
+
+		
+
+			<h2>My Favorite Things</h2>
+
+			<div class="memory-box">
+
+				<ul>
+					<li>🖤 Suka ice cream dan jajan</li>
+					<li>🖤 Suka desain dan edit foto</li>
+					<li>🖤 Suka quality time bareng teman</li>
+					<li>🖤 Suka mendengarkan musik</li>
+					<li>🖤 Suka membuat kenangan seru</li>
+				</ul>
+
+			</div>
+
+			<p style="margin-top:35px;">
+				Bagi aku, hidup yang bahagia adalah hidup
+				yang bisa dinikmati dengan penuh rasa syukur,
+				cerita lucu, dan orang-orang baik di sekeliling.
+			</p>
+
+			<div class="button-box">
+				<a href="index.html" class="button">
+					Back Home
+				</a>
+			</div>
+
+		</div>
+
+	</div>
+
+	<footer id="contact">
+		<p>Made with 🖤 — Ghina Raudhatul Janna 2026</p>
+	</footer>
+
+</body>
+</html>

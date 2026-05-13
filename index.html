@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Portfolio Ginces</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+	<style>
+
+		*{
+			margin:0;
+			padding:0;
+			box-sizing:border-box;
+			font-family:'Poppins', sans-serif;
+		}
+
+		body{
+			background:#111;
+			color:white;
+		}
+
+		/* NAVBAR */
+
+		nav{
+			width:100%;
+			padding:25px 60px;
+			background:#000;
+			position:sticky;
+			top:0;
+			z-index:1000;
+			border-bottom:1px solid #222;
+		}
+
+		nav ul{
+			display:flex;
+			justify-content:center;
+			gap:40px;
+			list-style:none;
+		}
+
+		nav ul li a,
+		nav ul li{
+			text-decoration:none;
+			color:white;
+			font-size:15px;
+			transition:0.3s;
+		}
+
+		nav ul li a:hover{
+			color:#999;
+		}
+
+		/* HEADER */
+
+		header{
+			padding:100px 10%;
+		}
+
+		.container{
+			width:100%;
+		}
+
+		.row{
+			display:flex;
+			align-items:center;
+			justify-content:space-between;
+			gap:50px;
+			flex-wrap:wrap;
+		}
+
+		.col{
+			flex:1;
+			min-width:300px;
+		}
+
+		h1{
+			font-size:70px;
+			line-height:90px;
+			margin-bottom:25px;
+		}
+
+		h2{
+			font-size:45px;
+			margin-bottom:20px;
+		}
+
+		p{
+			font-size:18px;
+			line-height:32px;
+			color:#ccc;
+			margin-bottom:25px;
+		}
+
+		ul li{
+			line-height:35px;
+			color:#ddd;
+		}
+
+		/* IMAGE */
+
+		img{
+			width:100%;
+			border-radius:20px;
+			transition:0.4s;
+		}
+
+		img:hover{
+			transform:scale(1.03);
+		}
+
+		/* BUTTON */
+
+		.button{
+			display:inline-block;
+			padding:15px 35px;
+			background:white;
+			color:black;
+			text-decoration:none;
+			border-radius:50px;
+			margin-top:25px;
+			font-weight:600;
+			transition:0.4s;
+		}
+
+		.button:hover{
+			background:#444;
+			color:white;
+		}
+
+		/* PROJECT */
+
+		.project{
+			padding:90px 10%;
+			border-top:1px solid #222;
+		}
+
+		.blue{
+			background:#181818;
+		}
+
+		/* SKILL */
+
+		.skill-list{
+			padding:60px 10%;
+			background:#000;
+			list-style:none;
+		}
+
+		.skill-list li{
+			font-size:18px;
+			padding:10px 0;
+		}
+
+		/* FOOTER */
+
+		footer{
+			text-align:center;
+			padding:60px 20px;
+			background:#000;
+			border-top:1px solid #222;
+		}
+
+		footer h2{
+			font-size:35px;
+			margin-bottom:20px;
+		}
+
+		footer p{
+			color:#888;
+		}
+
+		/* RESPONSIVE */
+
+		@media(max-width:768px){
+
+			h1{
+				font-size:45px;
+				line-height:60px;
+			}
+
+			h2{
+				font-size:30px;
+			}
+
+			nav{
+				padding:20px;
+			}
+
+			nav ul{
+				flex-wrap:wrap;
+				gap:20px;
+			}
+
+			.project,
+			header{
+				padding:60px 7%;
+			}
+
+		}
+
+	</style>
+
+</head>
+
+<body>
+
+	<!-- NAVBAR -->
+
+	<nav>
+
+		<ul>
+
+			<li><a href="#contact">Contact</a></li>
+			<li>Works</li>
+			<li>Experience</li>
+			<li><strong>Home</strong></li>
+			<li><a href="profil.html">Profil</a></li>
+
+			<li>
+				<a href="https://instagram.com" target="_blank">
+					Instagram
+				</a>
+			</li>
+
+			<li>Linkedin</li>
+
+		</ul>
+
+	</nav>
+
+	<!-- HEADER -->
+
+	<header>
+
+		<div class="container">
+
+			<div class="row">
+
+				<div class="col">
+
+					<h1>
+						Hi, I'm <br>
+						Ginces
+					</h1>
+
+					<ul>
+
+						<li>~ seorang yang sangat cinta ice cream</li>
+						<li>~ suka jajan</li>
+						<li>~ gemoi</li>
+						<li>~ suka mendesain</li>
+						<li>~ cantik no debat</li>
+
+					</ul>
+
+					<a href="#" class="button">
+						Add Me
+					</a>
+
+				</div>
+
+				<div class="col">
+
+					<img src="img/gina.jpeg" alt="gina">
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</header>
+
+	<!-- SKILL -->
+
+	<section>
+
+		<ul class="skill-list">
+
+			<li>01 ~ menangis number one</li>
+			<li>02 ~ carlota</li>
+			<li>03 ~ i like jajannn</li>
+			<li>04 ~ bisa menyelesaikan masalah dengan baik, tapi menangis dulu</li>
+			<li>05 ~ bisa komunikasi dengan baik</li>
+
+		</ul>
+
+	</section>
+
+	<!-- ABOUT -->
+
+	<section class="project blue">
+
+		<div class="row">
+
+			<div class="col">
+
+				<img src="img/ghina.jpeg">
+
+			</div>
+
+			<div class="col">
+
+				<h2>About Me</h2>
+
+				<p>
+					nama gue gina, tapi orang-orang lebih sering panggil dengan sebutan "ginces", kalo lo semua bertanya kenapa... ya karna gue 100% princes selain itu gue juga gemoi si hahaha
+				</p>
+
+				<a href="detail1.html" class="button">
+					Read More
+				</a>
+
+			</div>
+
+		</div>
+
+	</section>
+
+	<!-- KORLAP -->
+
+	<section class="project">
+
+		<div class="row">
+
+			<div class="col">
+
+				<h2>Korlap</h2>
+
+				<p>
+					foto ini ketika gue menjadi korlap, bangga banget si sejujurnya di posisi ini kapan lagi kalian di pimpin korlap cantik
+				</p>
+
+				<a href="detail2.html" class="button">
+					Read More
+				</a>
+
+			</div>
+
+			<div class="col">
+
+				<img src="img/korlap.jpeg">
+
+			</div>
+
+		</div>
+
+	</section>
+
+	<!-- REGU ANGGREK -->
+
+	<section class="project blue">
+
+		<div class="row">
+
+			<div class="col">
+
+				<img src="img/techstart.jpeg">
+
+			</div>
+
+			<div class="col">
+
+				<h2>Regu Anggrek</h2>
+
+				<p>
+					ini dia yang paling ditunggu, REGU ANGGREK sejujurnya circle gue ini paling ikonik si karna siapa si yang tidak kenal orang didalam circle ini, kalo kalian bertanya kenapa kita semua berteman, jawabannya simple yaitu selain asbun kita juga se-plenger itu
+				</p>
+
+				<!-- BUTTON FIX -->
+				<a href="detail3.html" class="button">
+					Read More
+				</a>
+
+			</div>
+
+		</div>
+
+	</section>
+
+	<!-- PBMF -->
+
+	<section class="project">
+
+		<div class="row">
+
+			<div class="col">
+
+				<img src="img/pbmf.jpeg">
+
+			</div>
+
+			<div class="col">
+
+				<h2>PBMF</h2>
+
+				<p>
+					ini foto yang paling gue suka si sejujurnya, foto sejarah kaya gue berwibawa disini anjayyy, semua orang patuh ke gue yahahahaiiiii
+				</p>
+
+				<!-- BUTTON FIX -->
+				<a href="detail4.html" class="button">
+					Read More
+				</a>
+
+			</div>
+
+		</div>
+
+	</section>
+
+	<!-- FOOTER -->
+
+	<footer id="contact">
+
+		<h2>
+			Mau tanya lebih lanjut tentang saya?
+			<br>
+			Tidak usah 
+		</h2>
+
+		<p>
+			Made with ❤️ - Ghina Raudhatul Janna 2026
+		</p>
+
+	</footer>
+
+</body>
+</html>
